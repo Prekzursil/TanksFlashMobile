@@ -20,23 +20,23 @@
     "format:check": "prettier . --check"
   },
   "dependencies": {
-    "@ruffle-rs/ruffle": "0.7.1"
+    "@ruffle-rs/ruffle": "0.8.0"
   },
   "devDependencies": {
-    "@applitools/eyes-playwright": "^1.52.1",
-    "@chromatic-com/playwright": "^1.0.0",
+    "@applitools/eyes-playwright": "^1.55.0",
+    "@chromatic-com/playwright": "^1.1.0",
     "@playwright/test": "1.65.1",
     "@eslint/js": "10.0.1",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
-    "chromatic": "^18.14.4",
+    "chromatic": "^18.15.3",
     "playwright": "1.65.1",
     "prettier": "3.10.1",
-    "typescript-eslint": "8.72.2",
+    "typescript-eslint": "8.74.0",
     "typescript": "~6.0.3",
     "typescript7": "npm:typescript@~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "overrides": {
     "@storybook/core": "8.6.19",
